@@ -16,7 +16,7 @@ Bot will send last 5 messages for each number in each request. So use number and
 # ⚝ Installation
 1. **Clone repository**:
     ```bash
-    git clone https://github.com/yakuwait/Bot.git
+    git clone https://github.com/yakuwait/OnlineSimBot-main.git
     ```
 2. **Navigate to OnlineSimBot**:
     ```bash
@@ -34,7 +34,7 @@ Bot will send last 5 messages for each number in each request. So use number and
 
 # 🕸 Configuration
 Open `src/token.txt` and put your bot's token in that file. Get token from [bot father](https://t.me/botfather)
-> Example token: **1234567890:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa**
+> Example token: **8603925028:AAETfGb0r3ud-wFRzJPatAn67gN4wF4o5KI**
 + **Lanuch the bot**:
     After configuring the token, simply run `main.py` to launch your bot: 
     ```bash
